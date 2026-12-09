@@ -25,7 +25,7 @@ The [submission workflow](https://github.com/sineorg/store/blob/main/.github/wor
 - Description: Hide selected Zen Spaces on this device while keeping them synced.
 - License: MIT
 - Browser: Zen
-- AI disclosure: `full`
+- AI disclosure: `yes`
 - Metadata: [theme.json](theme.json)
 - Preview: [marketplace-preview.png](marketplace-preview.png), 1536 × 1024 PNG, before/after illustration
 - Screenshots: [plus menu](screenshots/plus-menu.png), [context menu](screenshots/context-menu.png), [settings](screenshots/settings.png)
